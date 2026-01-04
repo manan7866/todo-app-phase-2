@@ -212,6 +212,8 @@ See `.specify/memory/constitution.md` for code quality, testing, performance, se
 ## Active Technologies
 - Python 3.8+ + Standard library only (no external dependencies) (001-todo-app-core)
 - In-memory list of dictionaries (N/A for persistent storage) (001-todo-app-core)
+- Python 3.11 (Backend), JavaScript/TypeScript (Frontend) + FastAPI, Next.js App Router, Better Auth, SQLModel, Neon PostgreSQL (002-todo-fullstack)
+- Neon Serverless PostgreSQL with SQLModel ORM (002-todo-fullstack)
 
 ## Recent Changes
 - 001-todo-app-core: Added Python 3.8+ + Standard library only (no external dependencies)
